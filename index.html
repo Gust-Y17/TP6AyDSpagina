@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Censo Nacional Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form">
+        <header>
+            <h1>Formulario de Censo Nacional</h1>
+            <h3>    Viviendas Particulares</h3>
+            <h4>Complete correctamente los espacios vacios o seleccione la opcion correcta.</h4>
+        </header>
+        <div class="prim">
+            <input type="text" name="Apellido y Nombre" id="nombre" placeholder="Ingrese Apellido y Nombre">
+            <input type="number" name="Edad" id="edad" placeholder="Ingrese su edad" >
+            <input type="number" name="Nro. DNI" id="dni" placeholder="Ingrese su DNI">
+            <select name="Sexo" id="genero">
+                <option value="femenino">Femenino</option>
+                <option value="masculino">Masculino</option>
+                <option value="otro">No binario</option>
+            </select>
+            <select name="Nivel Educativo" id="educ">
+                <option value="primaria">Primaria Completa</option>
+                <option value="secundaria">Secundaria Completa</option>
+                <option value="avansado">Terciario/Universitario</option>
+            </select>
+            <input type="text" name="Ocupacion" id="ocup" placeholder="¿A que se dedica?">
+            <input type="text" name="Tipo de Vivienda" id="casa" placeholder="Ingrese ingrese tipo de vivienda">
+            <input type="text" name="Acceso a Servicios" id="acce" placeholder="Acceso a Servicios luz, agua, internet">
+            <input type="text" name="Discapacidad" id="discapaci" placeholder="Tiene alguna Discapacidad ¿si o no?">
+            <select name="Tipo de Transporte" id="trans">
+                <option value="auto">Auto</option>
+                <option value="auto">Trailer</option>
+                <option value="auto">Moto</option>
+            </select>
+
+        </div>
+
+        <div class="segun">
+            <input type="text" name="Provincia" id="provi" placeholder="Ingrese provincia">
+            <input type="text" name="Departamento" id="dep" placeholder="Ingrese departamento">
+            <input type="text" name="Localidad" id="locali" placeholder="Ingrese localidad">
+            <input type="text" name="Observacion" id="obser" placeholder="Escriba lo que observe inportante">
+            <input type="image" name="Firma del Cenista" id="cenista" placeholder="Ingrece una imagen de la firma">
+            <input type="image" name="Firma del Supervisor" id="supervi" placeholder="Ingrese una imagen de la firma">
+            <input type="date" name="Fecha" id="fecha">
+            <input type="number" name="Codigo" id="codigo" placeholder="Codigo del Supervisor">
+
+        </div>
+        <input type="submit" value="Enviar" class="botons">
+    </div>
+</body>
+</html>

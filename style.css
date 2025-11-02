@@ -1,0 +1,75 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-image: url('img/fondo.png');
+}
+.form{
+    height: auto;
+    width: 460px;
+    background-color: rgb(192, 190, 253);
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 10px;
+    font-family: 'calibri';
+    color: rgb(32, 30, 30);
+    box-shadow: 8px 15px 36px #777777;
+}
+header{
+    margin-bottom: 20px;
+}
+header h3{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.form h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+header h4 {
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+}
+.prim input{
+    width: 100%;
+    background-color:rgb(200,200, 250) ;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #4769e2;
+    font-family: 'calibri';
+    font-size: 15px;
+}
+.segun input{
+    width: 100%;
+    background-color:rgb(200,200, 250) ;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #4769e2;
+    font-family: 'calibri';
+    font-size: 15px;
+}
+.prim select {
+    width: 100%;
+    background-color:rgb(176, 176, 250) ;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    font-family: 'calibri';
+    font-size: 15px;
+}
+.form .botons{
+    width: 100%;
+    background-color: #1f53c5;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+}
